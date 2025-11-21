@@ -1,0 +1,1 @@
+# mi-asistente-personal-en-principio-me-funciono-en-terminal-ya-luego-quise-crear-una-app-error
